@@ -1,0 +1,7 @@
+Flask
+pandas
+numpy
+catboost
+joblib
+requests
+sklearn
